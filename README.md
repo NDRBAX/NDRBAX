@@ -1,4 +1,4 @@
-![Logo](assets/cover.gif)
+<!-- ![Logo](assets/cover.gif) -->
 
 <div align="center">
 
