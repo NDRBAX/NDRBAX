@@ -2,6 +2,8 @@
 
 <div align="center">
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFF&center=true&multiline=true&width=435&height=60&lines=Hi+there!++I%E2%80%99m+NDRBAX;+Fullstack+Developer+Web+%26+Mobile+)](https://github.com/NDRBAX)
+
 ![Wakatime badge](https://wakatime.com/badge/user/86d7ec69-f6ba-4041-8e22-8c92ba3fc1de.svg)
 ![Profile views](https://komarev.com/ghpvc/?username=NDRBAX)
 ![Followers](https://img.shields.io/github/followers/NDRBAX?label=Followers&style=social)
@@ -9,8 +11,6 @@
 </div>
 
 <div align="center">
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFF&center=true&multiline=true&width=435&height=60&lines=Hi+there!++I%E2%80%99m+NDRBAX;+Fullstack+Developer+Web+%26+Mobile+)](https://github.com/NDRBAX)
 
 [![HTML](https://img.shields.io/badge/HTML-E34F26.svg?style=flat-square&logo=html5&logoColor=white)](https://github.com/search?q=user%3ANDRBAX+language%3Ahtml)
 [![CSS](https://img.shields.io/badge/CSS-1572B6.svg?style=flat-square&logo=css3&logoColor=white)](https://github.com/search?q=user%3ANDRBAX+language%3Acss)
