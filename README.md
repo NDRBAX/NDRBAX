@@ -12,27 +12,34 @@
 
 <div align="center">
 
-
-### 🛠️ Tech Stack
-
-**Core Stack**
-
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+</br>
+
 ![Angular](https://img.shields.io/badge/Angular-0F0F11?style=flat-square&logo=angular&logoColor=white)
 [![React](https://img.shields.io/badge/React-20232a.svg?logo=react&style=flat-square&logoColor=%2361DAFB)]()
 [![NextJs](https://img.shields.io/badge/Next.js-e4e7ea.svg?style=flat-square&logo=nextdotjs&logoColor=black)]()
 [![Django](https://img.shields.io/badge/Django-092e20.svg?logo=django&style=flat-square&logoColor=white)]()
+
+</br>
+
 [![SQL](https://img.shields.io/badge/SQL-3867d6.svg?style=flat-square&logo=liquibase&logoColor=white)]()
 [![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)]()
+
+</br>
+
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![XL Deploy](https://img.shields.io/badge/XL_Deploy-344054?style=flat-square)
 ![XL Release](https://img.shields.io/badge/XL_Release-344054?style=flat-square)
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
 ![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
+
+</br>
+
 ![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-6366F1?style=flat-square)
 
 
