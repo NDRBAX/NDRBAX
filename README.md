@@ -12,7 +12,31 @@
 
 <div align="center">
 
-[![HTML](https://img.shields.io/badge/HTML-E34F26.svg?style=flat-square&logo=html5&logoColor=white)](https://github.com/search?q=user%3ANDRBAX+language%3Ahtml)
+
+### 🛠️ Tech Stack
+
+**Core Stack**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-0F0F11?style=flat-square&logo=angular&logoColor=white)
+[![React](https://img.shields.io/badge/React-20232a.svg?logo=react&style=flat-square&logoColor=%2361DAFB)]()
+[![NextJs](https://img.shields.io/badge/Next.js-e4e7ea.svg?style=flat-square&logo=nextdotjs&logoColor=black)]()
+[![Django](https://img.shields.io/badge/Django-092e20.svg?logo=django&style=flat-square&logoColor=white)]()
+[![SQL](https://img.shields.io/badge/SQL-3867d6.svg?style=flat-square&logo=liquibase&logoColor=white)]()
+[![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)]()
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![XL Deploy](https://img.shields.io/badge/XL_Deploy-344054?style=flat-square)
+![XL Release](https://img.shields.io/badge/XL_Release-344054?style=flat-square)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-6366F1?style=flat-square)
+
+
+<!-- [![HTML](https://img.shields.io/badge/HTML-E34F26.svg?style=flat-square&logo=html5&logoColor=white)](https://github.com/search?q=user%3ANDRBAX+language%3Ahtml)
 [![CSS](https://img.shields.io/badge/CSS-1572B6.svg?style=flat-square&logo=css3&logoColor=white)](https://github.com/search?q=user%3ANDRBAX+language%3Acss)
 [![Sass](https://img.shields.io/badge/Sass-CC6699.svg?style=flat-square&logo=sass&logoColor=white)]()
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black)](https://github.com/search?q=user%3ANDRBAX+language%3Ajavascript)
@@ -32,7 +56,7 @@
 [![Heroku](https://img.shields.io/badge/Heroku-430098.svg?style=flat-square&logo=heroku&logoColor=white)]()
 [![Vercel](https://img.shields.io/badge/Vercel-000000.svg?style=flat-square&logo=vercel&logoColor=white)]()
 [![Git](https://img.shields.io/badge/Git-FFF.svg?logo=git&style=flat-square&logoColor=F05033)]()
-[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)]()
+[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)]() -->
 
 </div>
 
