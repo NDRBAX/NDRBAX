@@ -2,7 +2,7 @@
 
 <div align="center">
  
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&multiline=true&repeat=false&width=600&height=100&lines=Hi%2C+I'm+NDRBAX.;Full-Stack+Software+Engineer;Java+%C2%B7+Angular+%C2%B7+DevOps+%C2%B7+AI)](https://github.com/NDRBAX)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&multiline=true&repeat=false&width=600&height=100&lines=Hi%2C+I'm+André.;Full-Stack+Software+Engineer;Java+%C2%B7+Angular+%C2%B7+DevOps+%C2%B7+AI)](https://github.com/NDRBAX)
 
 ![Wakatime badge](https://wakatime.com/badge/user/86d7ec69-f6ba-4041-8e22-8c92ba3fc1de.svg)
 ![Profile views](https://komarev.com/ghpvc/?username=NDRBAX)
